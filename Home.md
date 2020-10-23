@@ -6,7 +6,7 @@
 ![配置图](https://raw.githubusercontent.com/LGinC/EarthBackground/master/Properties/settingForm.png)
 
 
-上边是图片配置，下边是图片下载器配置。
+上边是[图片配置](https://github.com/LGinC/EarthBackground/wiki/%E5%9B%BE%E7%89%87%E9%85%8D%E7%BD%AE)，下边是图片下载器配置。
 
 
 
